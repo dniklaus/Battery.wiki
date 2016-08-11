@@ -144,4 +144,4 @@ The following class descriptions list the responsibilities and collaborations of
 * provides voltage sense factor inventory management read request
 
 The following more detailed class diagram gives you some hints for a possible implementation:
-![](https://raw.githubusercontent.com/wiki/Battery/pictures/pictures/battery_component_detailed_classdiagram.png)
+![](https://raw.githubusercontent.com/wiki/dniklaus/Battery/pictures/battery_component_detailed_classdiagram.png)
