@@ -79,6 +79,7 @@ The individual ratio values then have to be stored in a non-volatile memory as a
 | rawBattVoltage |  | [1] | number {0..NADCFullRange}, dependent to currrent voltage on analog input |
 | battVoltage |  | [V] | calculated voltage |
 
+
 | Formula to calculate Battery Voltage |
 |--|
 | battVoltage = rawBattVoltage * BattVoltageSenseFactor * ( VADCFullRange / NADCFullRange ) |
