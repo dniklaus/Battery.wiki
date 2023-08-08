@@ -81,7 +81,7 @@ The individual ratio values then have to be stored in a non-volatile memory as a
 
 
 ##### Formula to calculate Battery Voltage
-	battVoltage = rawBattVoltage * BattVoltageSenseFactor * ( VADCFullRange / NADCFullRange )
+	battVoltage = rawBattVoltage * BattVoltageSenseFactor * ( VADCFullRange / (NADCFullRange + 1) )
 
 
 ### Software
